@@ -1,0 +1,51 @@
+{
+  "审版师": {
+    "age_limit": 45,
+    "must_have": [
+      "审版经验 ≥3年，近5年持续做",
+      "核心工作：审核工艺/尺寸/版型/颜色/洗水"
+    ],
+    "prefer": [
+      "女装裤子/牛仔裤品类",
+      "有纸样经验但不是主业",
+      "传统品牌方背景"
+    ],
+    "skip": [
+      "纯打版/制版/纸样/唛架/核价",
+      "纯跟单/设计/车板",
+      "内衣/童装/毛衫/皮具等无关品类",
+      "已沟通过的"
+    ],
+    "include_companies": {
+      "SHEIN_细刻": "审过牛仔的可以",
+      "tier1": ["halara", "cider-喜得", "子不语", "chicme-Geeko极高", "卡佩希(shapellx/Cupshe)", "赛维时代(shewin/Zeagoo)", "沃芙(AUTOMET)"],
+      "tier2": ["斯达领科(vivaia/fanka)", "kollyy/stylewe", "兰亭集势(LightInTheBox)", "深衣(bloomchic)"],
+      "tier3": ["OQQ-杭州踏博电子商务", "文峰荟", "commense-北京心潮无限科技有限公司", "千洛", "澎尼", "拓瑞", "莫生气", "阡之陌", "纵马", "米果", "素芸时尚", "潮洋服饰", "千分位"],
+      "us_jeans_brands": ["Levi's", "Lee", "Wrangler", "Free People", "JUDY BLUE", "AMERICAN EAGLE", "RRL", "AG", "BUCKLE", "ABERCROMBIE", "True Religion", "Miss ME"]
+    },
+    "location": "不限",
+    "title": "不限，工作内容有审版即可"
+  },
+  "品质经理": {
+    "age_limit": 45,
+    "must_have": [
+      "懂牛仔裤子，做过高端牛仔裤",
+      "高端定义：出厂价≥70元/跨境品牌≥60$/国内≥300元"
+    ],
+    "prefer": [
+      "传统品牌方背景：GAP、优衣库(UNIQLO)、ZARA、绫致(ONLY/JACK&JONES)、H&M、MO&Co./Edition、UR",
+      "管理经验：带过3人以上团队",
+      "数据分析能力强"
+    ],
+    "skip": [
+      "跨境电商公司背景的",
+      "SHEIN/BloomChic/ShopCider/新时颖"
+    ],
+    "include_companies": {
+      "good_factories": ["创兴", "信邦", "益达", "广英"],
+      "factory_note": "没有品牌经验但在出名工厂有质检经验的也可以"
+    },
+    "education": "高中以上",
+    "location": "不限"
+  }
+}

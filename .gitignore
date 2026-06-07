@@ -1,0 +1,19 @@
+# Claude Code
+.claude/plans/
+.claude/projects/
+.claude/worktrees/
+
+# Boss CLI cache
+.boss-cli/
+
+# Config with real values (create from example)
+skills/boss-daily-brief/config.json
+skills/boss-daily-brief/feishu-auth-qr.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
